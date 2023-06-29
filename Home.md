@@ -1,0 +1,1 @@
+Welkom op de wiki van bRAIN, op deze wiki vind je onder andere de Design rationale.
