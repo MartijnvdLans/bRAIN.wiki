@@ -8,4 +8,4 @@ Op maandag hadden we onze laatste stand-up met Justus om te kijken wat we nog mo
 Deze week heb ik me gefocust op de ServiceWorker, zo heb ik ervoor kunnen zorgen dat de app installeerbaar is op de telefoon en heb ik ervoor kunnen zorgen dat er een offline pagina is die wordt laten zien op het moment dat je geen internet hebt.
 
 ## Blije opdrachtgever
-Op donderdag hebben we ons Prototype laten zien aan Mees en Timo, 2 van de 4 contactpersonen van Spatwater/bRAIN. Ze waren enorm enthousiast over de app die we hadden gemaakt en zeiden dat dit goed aansloot bij hun visie en zeker bruikbaar was voor hen. Ook waren ze nog erg enthousiast over de animatie.
+Op donderdag hebben we ons Prototype laten zien aan Mees en Timo, 2 van de contactpersonen van Spatwater/bRAIN. Ze waren enorm enthousiast over de app die we hadden gemaakt en zeiden dat dit goed aansloot bij hun visie en zeker bruikbaar was voor hen. Ook waren ze nog erg enthousiast over de animatie.
